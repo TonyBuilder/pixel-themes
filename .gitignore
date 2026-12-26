@@ -1,0 +1,13 @@
+# Written by Claude Code when it loads the plugin
+.claude-plugin/types/
+.mcpb-cache/
+
+# Previews made while drawing
+/out/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*~

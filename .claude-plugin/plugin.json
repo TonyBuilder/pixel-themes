@@ -1,0 +1,11 @@
+{
+  "name": "pixel-themes",
+  "version": "1.7.0",
+  "description": "Animated pixel-art themes for the Claude desktop app, switched with /pixel or from a panel",
+  "author": { "name": "TonyBuilder", "url": "https://github.com/TonyBuilder" },
+  "homepage": "https://github.com/TonyBuilder/pixel-themes",
+  "repository": "https://github.com/TonyBuilder/pixel-themes",
+  "license": "MIT",
+  "keywords": ["theme", "pixel-art", "christmas", "seasons", "cozy", "desktop"],
+  "types": "./types/index.d.ts"
+}

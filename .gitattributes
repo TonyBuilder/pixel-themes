@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+hooks/themes/**/scene.ts linguist-generated=true
+hooks/make-colors.js linguist-vendored=true
+hooks/make-colors.d.ts linguist-vendored=true

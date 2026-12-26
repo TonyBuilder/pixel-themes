@@ -1,0 +1,12 @@
+{
+  "name": "pixel-themes",
+  "description": "Animated pixel-art themes for the Claude desktop app",
+  "owner": { "name": "TonyBuilder" },
+  "plugins": [
+    {
+      "name": "pixel-themes",
+      "source": "./",
+      "description": "Animated pixel-art themes for the Claude desktop app"
+    }
+  ]
+}
